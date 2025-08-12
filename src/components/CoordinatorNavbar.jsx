@@ -4,7 +4,7 @@ export default function CoordinatorNavbar({ onLogout }) {
   const [expanded, setExpanded] = useState(false);
 
   return (
-    <nav className="bg-white shadow-sm sticky top-0 w-full py-4">
+    <nav className="bg-white shadow-sm sticky top-0 w-full py-4 z-50">
       <div className="container mx-auto flex items-center justify-between px-4">
         
         {/* Brand */}

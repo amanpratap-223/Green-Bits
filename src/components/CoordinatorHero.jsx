@@ -1,4 +1,3 @@
-// src/components/CoordinatorHero.jsx
 import heroRight from "../assets/hero-right.webp"; // or .png if that's what you saved
 
 const CoordinatorHero = () => {
@@ -6,6 +5,7 @@ const CoordinatorHero = () => {
     <section className="bg-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+          
           {/* LEFT: Headline + copy */}
           <div>
             <h1 className="space-y-3">
@@ -28,7 +28,7 @@ const CoordinatorHero = () => {
 
           {/* RIGHT: Image */}
           <div className="relative">
-            <div className="rounded-2xl border border-gray-200 bg-white p-2 shadow-lg">
+            <div className="lg:sticky lg:top-24 rounded-2xl border border-gray-200 bg-white p-2 shadow-lg">
               <img
                 src={heroRight}
                 alt="Analyzer and Planner preview"
